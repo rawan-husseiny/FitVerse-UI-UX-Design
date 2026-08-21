@@ -23,7 +23,7 @@ The project focuses on creating a simple, modern, and user-friendly experience.
 
 ## Figma Design
 
-[View Full Project on Figma]([YOUR_FIGMA_LINK](https://www.figma.com/design/lojUZgFuhDYTF8qwT1wGVr/Untitled?node-id=36-7&t=qO3dv6KImTbOvpap-1))
+[View Full Project on Figma](https://www.figma.com/design/lojUZgFuhDYTF8qwT1wGVr/Untitled?node-id=36-7&t=qO3dv6KImTbOvpap-1)
 
 ## Project Goal
 
